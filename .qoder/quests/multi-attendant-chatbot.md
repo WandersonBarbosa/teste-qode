@@ -39,7 +39,6 @@ A real-time multi-attendant chatbot system integrated with WhatsApp using Bailey
 - **HTTP Client:** Axios
 - **Routing:** React Router
 - **Forms:** React Hook Form
-- **Testing:** Jest, React Testing Library
 
 ### Infrastructure
 - **Database:** PostgreSQL 15+
